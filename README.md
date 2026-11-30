@@ -1,103 +1,58 @@
-<!--Header-->
-![header](https://capsule-render.vercel.app/api?type=blur&color=gradient&height=300&section=header&text=Welcome%20to%20My%20Dev%20World%F0%9F%A4%97&fontSize=40)
-#### Hi, I'm Yeobi 👋 A software engineer who loves clean code and creative solutions.
+<img src="assets/hero.svg" alt="김홍엽, 백엔드 개발자. 동작하는 시스템을 믿을 수 있는 시스템으로 만듭니다." width="100%">
 
-<!--Body-->
-## 🐥 About Me
+<p align="center">
+  <a href="mailto:yeobi.1130@gmail.com">이메일</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/100-hours-a-week/KTB4-3rd-BE">모여타 저장소</a>
+</p>
 
-### 👋 Hi there!
-I’m a **senior Computer Engineering student at Hongik University (expected to graduate in 2026)**, passionate about building reliable and well-structured software systems.
+<br>
 
-- 🎯 Aspiring **Software Engineer** with strong fundamentals and a growth mindset  
-- 💻 Interested in **Java**, **Spring Boot**, and building software across **backend and mobile platforms**
-- 🚀 Currently exploring **system design** and preparing for **technical interviews**  
-- 🌱 Always learning and growing through side projects and collaboration  
-- 📍 Based in **Seoul, South Korea**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/moyeota-dark.svg">
+  <img src="assets/moyeota-light.svg" alt="대표 프로젝트 모여타. 지도에서 같은 방향으로 가는 사람을 찾아 택시팟과 카풀로 묶는 서비스. 대기 요청 1만 건일 때 초당 DB 쿼리 293회에서 24회, 서버 강제 종료 시 유실 평균 17건에서 0건, Kafka 브로커 55초 중지 중 요청 성공률 27%에서 오류 0건." width="100%">
+</picture>
 
----
+<br>
 
-## 🛠 Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-title-dark.svg">
+  <img src="assets/projects-title-light.svg" alt="그 밖의 프로젝트" width="100%">
+</picture>
 
-- 📌 [Internal Q&A Platform (Financial Company)](https://github.com/Likelion-Hongik-Business-Project)  
-  금융기업 내부 부서 간 반복되는 업무 질의를 효율적으로 관리하기 위한 웹 애플리케이션
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-talktalk-dark.svg"><img src="assets/project-talktalk-light.svg" alt="톡톡, 실시간 채팅 커뮤니티 서비스" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-conx-dark.svg"><img src="assets/project-conx-light.svg" alt="CONX, CEOS 23기 프로젝트의 프론트엔드" width="49%"></picture>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wiki-dark.svg"><img src="assets/project-wiki-light.svg" alt="사내 위키, 인수인계와 업무 기록을 관리하는 사내 위키 서비스" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dodutch-dark.svg"><img src="assets/project-dodutch-light.svg" alt="DoDutch, 여행 경비를 나눠 정산하는 서비스" width="49%"></picture>
+</p>
 
-- 📌 [DoDutch](https://github.com/DoDutch)
-  여행 경비 정산을 위한 Spring Boot 기반 웹앱 애플리케이션  
+<p align="center">
+  저장소&nbsp;&nbsp;<a href="https://github.com/Yeobi00/TalkTalk-BE">톡톡</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/CEOS-CONX/CONX-FE">CONX</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Likelion-Hongik-Business-Project/ShinhanCard-BE">사내 위키</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/DoDutch">DoDutch</a>
+</p>
 
-- 📌 [Garden](https://github.com/codeit-garden)  
-  집중 시간 관리를 위한 Node.js 기반 웹앱 애플리케이션
+<details>
+<summary>예전 프로젝트 더 보기</summary>
+<br>
 
-- 📌 [Purever](https://github.com/Team-Purever)  
-  반려동물과의 행복한 이별을 위한 Django 기반 웹 애플리케이션
-  
-- 📌 [POM(Peace of Memory)](https://github.com/POM-Peace-of-memory)  
-  추억 일기장 기록을 위한 Node.js 기반 웹 애플리케이션
+| 프로젝트 | 무엇을 만들었나 |
+| :-- | :-- |
+| [Garden](https://github.com/codeit-garden) | 집중 시간을 관리하는 웹 서비스 |
+| [Purever](https://github.com/Team-Purever) | 반려동물과의 이별을 돕는 웹 서비스 |
+| [POM](https://github.com/POM-Peace-of-memory) | 추억을 일기로 기록하는 웹 서비스 |
 
----
+</details>
 
-## 💼 Experience
+<br>
 
-- 🏢 **Software Development Internship**  
-  바삭한소프트 (2025.07.01 ~ 2025.12.28)  
-  Flutter 기반 모바일 시뮬레이션 게임 앱 **수험생키우기** 개발 및 라이브 서비스 운영
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="걸어온 길. 2026.11 카카오테크 부트캠프 4기 우수 수료, 2026.08 모여타 시작, 2026.08 CEOS 23기 베스트 프로덕트상, 2026.06 톡톡, 2025.12 오픈소스 PR 병합, 2025.07 바삭한소프트 인턴, 2025.07 멋쟁이사자처럼과 신한카드 협업." width="100%">
+</picture>
 
----
+<br>
 
-## 🌱 Open Source
-
-- **fan_carousel_image_slider** (Flutter)  
-  Resolved a touch event issue caused by an animation layer blocking pointer events.  
-  Applied `IgnorePointer` and submitted a PR, which was merged.  
-  🔗 https://github.com/marjandn/fan_carousel_image_slider/pull/6
-  
----
-
-## 🧰 Tech Stack
-
-### Languages
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=OpenJDK&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=Dart&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
-
----
-
-### Frameworks
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=Spring&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=Flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=Django&logoColor=white"/>
-
----
-
-### Databases
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=Firebase&logoColor=black"/>
-
----
-
-### Tools
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/> <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=IntelliJIDEA&logoColor=white"/> <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=AndroidStudio&logoColor=white"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=Postman&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=white"/> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=Slack&logoColor=white"/> 
-
----
-
-## 🦁 Leadership
-
-- **LIKELION Hongik 13th Representative**  
-  Led club operations and planned onboarding sessions for beginners.  
-  Focused on balancing common sessions and part-based learning.
-
----
-
-## 📚 Certifications
-
-- 🗣️ **OPIC IH (Intermediate High)**
-
-- 🧪 **정보처리기사 (Engineer Information Processing)**
-
-- 🗃️ **SQLD (SQL Developer)**
-
-- 🗃️ **ADsP (Advanced Data Analytics Semi-Professional)**
-
----
-
-## 📫 Contact
-
-<a href="mailto:yeobi.1130@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white"/>
-</a>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="기술과 자격. Java, Spring Boot, JPA, WebSocket, MySQL, Redis, MongoDB, Kafka, AWS, Docker, Flutter, Next.js. 정보처리기사, SQLD, ADsP, OPIc IH." width="100%">
+</picture>
