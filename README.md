@@ -2,8 +2,8 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/moyeota-dark.svg"><img src="assets/moyeota-light.svg" alt="대표 프로젝트 모여타. 지도에서 같은 방향으로 가는 사람을 찾아 택시팟과 카풀로 묶는 서비스. 모놀리스 하나를 역할별 서버 4대로 배포. 대기 요청 1만 건일 때 초당 DB 쿼리 293회에서 24회, 서버 강제 종료 시 유실 평균 17건에서 0건, Kafka 브로커 55초 중지 중 요청 성공률 27%에서 오류 0건." width="100%"></picture>
-<a href="https://github.com/100-hours-a-week/KTB4-3rd-BE"><img src="assets/link-moyeota.svg" alt="모여타 저장소 열기" width="100%"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/moyeota-dark.svg"><img src="assets/moyeota-light.svg" alt="대표 프로젝트 모여타. 지도에서 같은 방향으로 가는 사람을 찾아 택시팟과 카풀로 묶는 서비스. 모놀리스 하나를 역할별 서버 4대로 배포하고 MySQL, MongoDB, Redis, Kafka를 사용. 대기 요청 1만 건일 때 초당 DB 쿼리 293회에서 24회, 서버 강제 종료 시 유실 평균 17건에서 0건, Kafka 브로커 55초 중지 중 요청 성공률 27%에서 오류 0건." width="100%"></picture>
+<a href="https://github.com/Yeobi00/moyeota"><img src="assets/link-moyeota.svg" alt="모여타 저장소 열기" width="100%"></a>
 
 <br>
 
